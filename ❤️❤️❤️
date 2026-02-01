@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>For You ❤️</title>
+  <style>
+    body {
+      background-color: #ffe6f0;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding-top: 100px;
+    }
+    h1 {
+      color: #d63384;
+      font-size: 40px;
+    }
+    button {
+      background-color: #ff4d6d;
+      color: white;
+      border: none;
+      padding: 15px 30px;
+      font-size: 20px;
+      border-radius: 30px;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #e6005c;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Will you be my Valentine? 💖</h1>
+  <button onclick="sayYes()">Yes 💘</button>
+
+  <script>
+    function sayYes() {
+      document.body.innerHTML = "<h1>YAYYY!!! I knew it 😍💞</h1>";
+    }
+  </script>
+
+</body>
+</html>
